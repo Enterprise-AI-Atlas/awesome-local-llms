@@ -79,6 +79,7 @@ Applications for chatting with local models through a friendly interface.
 - **[Lobe Chat](https://github.com/lobehub/lobe-chat)** `Community` — Modern chat UI supporting Ollama and other local providers.
 - **[LibreChat](https://github.com/danny-avila/LibreChat)** `Community` — Multi-provider chat UI with Ollama and local endpoint support.
 - **[Chatbox](https://github.com/Bin-Huang/chatbox)** `Community` — Cross-platform desktop client for local and remote LLMs.
+- **[Wren](https://github.com/bunnyxoii/wren)** `Community` — Free local AI companion and AI pet for Windows. Desktop app with avatar, voice, memory, and screen/camera vision. Runs GGUF models offline via llama.cpp.
 - **[Oterm](https://github.com/ggozad/oterm)** `Community` — Terminal client for Ollama with conversation management.
 - **[SillyTavern](https://github.com/SillyTavern/SillyTavern)** `Community` — Frontend for role-play and character-driven chats with local LLM backends.
 
