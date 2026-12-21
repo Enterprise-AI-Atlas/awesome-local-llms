@@ -46,6 +46,7 @@ Core libraries and servers that run LLMs on your own hardware.
 - **[llamafile](https://github.com/Mozilla-Ocho/llamafile)** `Community` — Single-file executable LLMs that run on macOS, Linux, and Windows without installation.
 - **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** `Community` — Easy-to-use llama.cpp wrapper with a built-in web UI, story tools, and multi-backend GPU support.
 - **[SGLang](https://github.com/sgl-project/sglang)** `Community` — Structured generation and fast serving runtime for local and distributed LLMs.
+- **[AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang)** `Community` — NVIDIA CUDA add-on for SGLang that adds DFlash2 recurrent-state replay and optional tree verification for supported models.
 
 ---
 
