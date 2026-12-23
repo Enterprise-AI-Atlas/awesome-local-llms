@@ -124,7 +124,7 @@ Frameworks for supervised fine-tuning, LoRA/QLoRA, and preference tuning on your
 
 Frameworks and applications for retrieval-augmented generation using local models and vector stores.
 
-- **[aiFetchly](https://www.aifetchly.com)** `Official` — Open-source (Apache-2.0), local-first desktop AI agent for Windows/macOS/Linux for business automation (research, documents, customer communication, scheduled workflows) with plugins/MCP and business knowledge. Freemium. Source: https://github.com/robertzengcn/aiFetchly - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** `Community` — All-in-one local workspace with document RAG, agents, and multi-model support.
+- **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** `Community` — All-in-one local workspace with document RAG, agents, and multi-model support.
 - **[PrivateGPT](https://github.com/zylon-ai/private-gpt)** `Community` — Local RAG and chat solution designed for privacy with no data leaving the machine.
 - **[RAGFlow](https://github.com/infiniflow/ragflow)** `Community` — Open-source RAG engine with document parsing and local model support.
 - **[LangChain](https://github.com/langchain-ai/langchain)** `Official` — Framework for building applications that connect local LLMs, vector stores, and tools.
