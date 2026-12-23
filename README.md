@@ -75,6 +75,7 @@ Applications for chatting with local models through a friendly interface.
 - **[LM Studio](https://lmstudio.ai/)** `Official` — Desktop app to discover, download, and chat with local GGUF models.
 - **[Jan](https://jan.ai/)** `Official` — Open-source, privacy-first ChatGPT alternative that runs models locally.
 - **[GPT4All](https://www.nomic.ai/gpt4all)** `Official` — Offline chat application with a bundled model downloader and local-first defaults.
+- **[aiFetchly](https://www.aifetchly.com)** `Official` — Open-source (Apache-2.0), local-first desktop AI agent for Windows/macOS/Linux for business automation (research, documents, customer communication, scheduled workflows) with plugins/MCP and business knowledge. Freemium. Source: https://github.com/robertzengcn/aiFetchly
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** `Community` — Local and private workspace for chatting with documents and local LLMs.
 - **[Lobe Chat](https://github.com/lobehub/lobe-chat)** `Community` — Modern chat UI supporting Ollama and other local providers.
 - **[LibreChat](https://github.com/danny-avila/LibreChat)** `Community` — Multi-provider chat UI with Ollama and local endpoint support.
