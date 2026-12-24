@@ -160,6 +160,7 @@ GPUs, SDKs, and backends that accelerate local LLM inference.
 
 - **[NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit)** `Official` — SDK and runtime for GPU-accelerated inference on NVIDIA hardware.
 - **[AMD ROCm](https://github.com/ROCm/ROCm)** `Official` — Open-source GPU compute stack for running LLMs on AMD Radeon and Instinct GPUs.
+- **[Radeon Foundry](https://github.com/arunniperk/radeon-foundry)** `Community` — Linux scripts for installing, tuning, and benchmarking local LLM inference on the AMD Radeon RX 9070 XT using ROCm/HIP (MITNC, noncommercial).
 - **[Apple Metal](https://developer.apple.com/metal/)** `Official` — GPU framework powering MLX and llama.cpp on Apple Silicon.
 - **[Intel OpenVINO](https://github.com/openvinotoolkit/openvino)** `Official` — Toolkit for optimizing and accelerating inference on Intel CPUs, GPUs, and NPUs.
 - **[ONNX Runtime](https://onnxruntime.ai/)** `Official` — Cross-platform inference accelerator with support for CUDA, DirectML, ROCm, and OpenVINO.
