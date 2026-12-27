@@ -63,6 +63,7 @@ Real model families and community quantization hubs that make large models runna
 - **[bartowski GGUF Models](https://huggingface.co/bartowski)** `Community` — Curated GGUF quantizations of popular open models.
 - **[MLX Community](https://huggingface.co/mlx-community)** `Community` — Ready-to-run MLX-converted models for Apple Silicon.
 - **[Nous Hermes 3](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)** `Community` — General-purpose, fine-tuned open model by Nous Research.
+- **[quantized.uk](https://quantized.uk/)** `Community` — Free, no-login local LLM VRAM calculator, deployment fit advisor, and quantized model index covering 202 models and 127 GPUs/Macs.
 
 ---
 
