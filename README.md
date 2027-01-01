@@ -46,6 +46,8 @@ Core libraries and servers that run LLMs on your own hardware.
 - **[llamafile](https://github.com/Mozilla-Ocho/llamafile)** `Community` — Single-file executable LLMs that run on macOS, Linux, and Windows without installation.
 - **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** `Community` — Easy-to-use llama.cpp wrapper with a built-in web UI, story tools, and multi-backend GPU support.
 - **[SGLang](https://github.com/sgl-project/sglang)** `Community` — Structured generation and fast serving runtime for local and distributed LLMs.
+- **[dory2-metal](https://github.com/maralski/dory2-metal)** `Community` — Swift and Metal runtime for NVIDIA’s Dory2.0-4B on Apple silicon with one to four reasoning loops per request.
+  - Install: `brew install maralski/tap/dory2-metal`
 
 ---
 
